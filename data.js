@@ -27,7 +27,7 @@ const P = [
   { id: "glpi", g: "ap", t: "GLPI : parc et tickets liés à l'annuaire", s: "GLPI 11 sur Debian, connexion avec le compte Windows, inventaire automatique.",
     d: "Outil de gestion de parc et de tickets, sécurisé et relié à Active Directory.",
     b: ["Pile LAMP, base dédiée en moindre privilège", "Liaison LDAP avec compte de service et réplique DC02", "Profils Self-Service et Technician", "Ticket traité de bout en bout, agent d'inventaire sur le poste"],
-    c: ["C1", "C2", "C5"], tech: ["Debian 13", "GLPI 11", "MariaDB", "LDAP"], link: "AP1/GLPI/GLPI.md" },
+    c: ["C1", "C2", "C3", "C5"], tech: ["Debian 13", "GLPI 11", "MariaDB", "LDAP"], link: "AP1/GLPI/GLPI.md" },
   { id: "veeam", g: "ap", t: "Sauvegarde Veeam du contrôleur de domaine", s: "Sauvegarde quotidienne de DC01 et restauration testée.",
     d: "Serveur de sauvegarde dédié avec Veeam Backup & Replication Community.",
     b: ["Disque de sauvegarde ReFS 64 Ko", "Job quotidien, rétention 7 jours, traitement applicatif VSS", "Complète 7,3 Go puis incrémentale 344 Mo", "Restauration d'un fichier supprimé réussie"],
